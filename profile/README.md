@@ -14,7 +14,7 @@ Buildings are a major source of energy-related greenhouse gas emissions in the E
 | --- | --- |
 | Main Website | [relife-project.eu](https://relife-project.eu/) |
 | Documentation Wiki | [GitHub Wiki](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki) |
-| ReLIFE Platform (Staging) | [relife.test.ctic.es](https://relife.test.ctic.es/) |
+| ReLIFE Platform (Staging) | [platform.relife-project.eu](https://platform.relife-project.eu/) |
 | LinkedIn | [project-relife](https://www.linkedin.com/company/project-relife) |
 
 ## Acknowledgements
